@@ -1,24 +1,13 @@
 class Solution {
     public String reverseWords(String s) {
-       String word = "";
-       String s2 = "";
-       s = s + " ";
+    String []s1=s.split("\\s+");
+    StringBuilder sb=new StringBuilder();
+    for(int i=s1.length-1;i>=0;i--)
+    {sb.append(s1[i]);
+     sb.append(" ");
 
-       for(int i = 0; i < s.length(); i++) {
-           char ch = s.charAt(i);
-
-           if(Character.isLetterOrDigit(ch)) {
-               word = word + ch;
-           }
-           else {
-               if(!word.isEmpty()) {
-                   s2 = word + " " + s2;
-                   word = "";
-               }
-           }
-       }
-
-       return s2.trim();
+    }
+  s=sb.toString();
+    return s.trim();
     }
 }
- 
