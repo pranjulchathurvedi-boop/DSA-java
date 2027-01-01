@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0005-longest-palindromic-substring) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0125-valid-palindrome](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0151-reverse-words-in-a-string) |
 ## String
 |  |
@@ -16,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0049-group-anagrams) |
+| [0125-valid-palindrome](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0151-reverse-words-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0438-find-all-anagrams-in-a-string) |
 ## Stack
