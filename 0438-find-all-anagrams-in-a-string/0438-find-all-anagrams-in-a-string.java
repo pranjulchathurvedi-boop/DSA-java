@@ -1,24 +1,35 @@
 class Solution {
     public List<Integer> findAnagrams(String s, String p) {
         List<Integer> a=new ArrayList<>();
-        int c=p.length();int i=0;
-        char[]ch=p.toCharArray();
-        Arrays.sort(ch);
-        String l=new String(ch);
-       while(c<=s.length())
+       int n=s.length();
+       int m=p.length();
+       int freq[]=new int [26];
+       int count[]=new int [26];
+      if(n<m)
+      {
+        return a;
+      }
+      else
+      {
+       for(int i=0;i<p.length();i++)
        {
-String s2=s.substring(i,c);
-char ch1[]=s2.toCharArray();
-Arrays.sort(ch1);
-s2=new String(ch1);
-if(l.equals(s2))
-{a.add(i);
-
-}
-i++;
-c++;
+        freq[p.charAt(i)-'a']++;
+         count[s.charAt(i)-'a']++;
        }
-       return a;
+       if(Arrays.equals(freq,count))
+       {
+        a.add(0);
+       }
+       for(int i=m;i<n;i++)
+       {
+        count[s.charAt(i)-'a']++;
+        count[s.charAt(i-m)-'a']--;
+        if((Arrays.equals(freq,count)))
+        {
+            a.add(i-m+1);
+        }
         
-    }
-}
+       }}
+       return a;
+    }}
+
