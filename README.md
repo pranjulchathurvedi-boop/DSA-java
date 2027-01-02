@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0049-group-anagrams) |
+| [0152-maximum-product-subarray](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0152-maximum-product-subarray) |
 ## Hash Table
 |  |
 | ------- |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0005-longest-palindromic-substring) |
+| [0152-maximum-product-subarray](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0152-maximum-product-subarray) |
 ## Manacher
 |  |
 | ------- |
