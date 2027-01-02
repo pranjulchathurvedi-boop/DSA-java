@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0151-reverse-words-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0438-find-all-anagrams-in-a-string) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Stack
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0049-group-anagrams](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0049-group-anagrams) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0438-find-all-anagrams-in-a-string) |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Sorting
 |  |
 | ------- |
@@ -71,4 +73,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/0005-longest-palindromic-substring) |
+## Counting
+|  |
+| ------- |
+| [1781-sum-of-beauty-of-all-substrings](https://github.com/pranjulchathurvedi-boop/DSA-java/tree/master/1781-sum-of-beauty-of-all-substrings) |
 <!---LeetCode Topics End-->
